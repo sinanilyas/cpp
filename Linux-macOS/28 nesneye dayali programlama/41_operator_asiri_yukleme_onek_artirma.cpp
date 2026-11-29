@@ -1,0 +1,35 @@
+#include <iostream>
+using namespace std;
+
+class Sayac
+{
+private:
+    int sayi;
+
+public:
+    Sayac(int baslangicDegeri) : sayi(baslangicDegeri)
+    {
+    }
+
+    void yazdir()
+    {
+        cout << sayi << endl;
+    }
+
+    /* Önek ++ operatörü (++sayac): Önce sayi artırılır, sonra artırılmış
+     * değerle yeni bir Sayac nesnesi oluşturulup döndürülür. */
+    Sayac operator++()
+    {
+        return Sayac(++sayi);
+    }
+};
+
+int main(int argc, char** argv)
+{
+    Sayac sayac(10);
+
+    (++sayac).yazdir(); // 11 (Döndürülen nesne)
+    sayac.yazdir();     // 11 (sayac nesnesi de artırıldı)
+
+    return 0;
+}
