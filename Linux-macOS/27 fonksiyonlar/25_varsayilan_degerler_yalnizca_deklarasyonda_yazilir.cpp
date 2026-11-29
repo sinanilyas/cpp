@@ -1,0 +1,26 @@
+#include <iostream>
+using namespace std;
+
+/* Fonksiyon deklarasyonu kullanılıyorsa
+ * varsayılan değerler yalnızca deklarasyonda yazılır */
+
+void cizgiCiz(int uzunluk = 10, char karakter = '-');
+
+int main(int argc, char** argv)
+{
+    cizgiCiz();       // ---------- (uzunluk 10, karakter '-')
+    cizgiCiz(5);      // -----      (karakter '-')
+    cizgiCiz(5, '*'); // *****
+
+    return 0;
+}
+
+void cizgiCiz(int uzunluk, char karakter)
+{
+    for (int i = 0; i < uzunluk; i++)
+    {
+        cout << karakter;
+    }
+
+    cout << endl;
+}
