@@ -15,7 +15,8 @@ int main(int argc, char** argv)
     cout << ad[0] << endl; // Ş harfini saklayan ilk eleman
     cout << ad[1] << endl; // Ş harfini saklayan ikinci eleman
 
-    // Ş harfi saklayan her iki eleman peş peşe yazdırılırsa ekranda gerçekten Ş görünür
+    // Ş harfini saklayan her iki eleman peş peşe yazdırılırsa
+    // ekranda gerçekten Ş görünür
     cout << ad[0] << ad[1] << endl;
 
     return 0;
