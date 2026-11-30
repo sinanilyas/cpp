@@ -10,10 +10,7 @@ int buyukOlan(int a, int b)
     /* a, b'den büyükse return a; çalıştırılır ve fonksiyon sona erer.
      * Fonksiyonun geri kalanı çalıştırılmadığı için else yazmaya gerek
      * yoktur. */
-    if (a > b)
-    {
-        return a;
-    }
+    if (a > b) return a;
 
     return b;
 

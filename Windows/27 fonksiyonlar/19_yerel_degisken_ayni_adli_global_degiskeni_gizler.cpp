@@ -8,7 +8,7 @@ void yazdir()
 {
     // Bu fonksiyonda sayi adında yerel değişken olmadığı için
     // global değişken kullanılır.
-    cout << "yazdir fonksiyonunda: " << sayi << endl;
+    cout << "yazdir: " << sayi << endl;
 }
 
 int main(int argc, char** argv)
@@ -21,9 +21,9 @@ int main(int argc, char** argv)
      * değişken gizlenir. */
     int sayi = 5;
 
-    cout << "main fonksiyonunda: " << sayi << endl; // main fonksiyonunda: 5
+    cout << "main: " << sayi << endl; // main: 5
 
-    yazdir(); // yazdir fonksiyonunda: 100
+    yazdir(); // yazdir: 100
 
     return 0;
 }
