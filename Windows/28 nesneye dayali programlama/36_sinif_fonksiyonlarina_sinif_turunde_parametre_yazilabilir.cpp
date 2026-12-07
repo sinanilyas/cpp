@@ -9,7 +9,7 @@ private:
     int dakika;
 
 public:
-    Zaman(int saatSayisi, int dakikaSayisi) : saat(saatSayisi), dakika(dakikaSayisi)
+    Zaman(int s, int d) : saat(s), dakika(d)
     {
         dakikayiDuzelt();
     }

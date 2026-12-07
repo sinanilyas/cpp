@@ -14,10 +14,10 @@ private:
 public:
     void hiziDegistir(int yeniHiz)
     {
-        if (yeniHiz >= 0 && yeniHiz <= 240)
-        {
-            hiz = yeniHiz;
-        }
+        // Hız geçerli değilse fonksiyondan çık
+        if (yeniHiz < 0 || yeniHiz > 240) return;
+
+        hiz = yeniHiz;
     }
 
     void hiziGoster()

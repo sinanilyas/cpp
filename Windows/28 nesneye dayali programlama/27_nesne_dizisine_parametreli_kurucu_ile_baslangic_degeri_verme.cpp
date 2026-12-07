@@ -10,7 +10,7 @@ private:
     int hiz;
 
 public:
-    Araba(string markaAdi, int baslangicHizi) : marka(markaAdi), hiz(baslangicHizi)
+    Araba(string m, int h) : marka(m), hiz(h)
     {
     }
 
@@ -29,7 +29,11 @@ int main(int argc, char** argv)
      * tanımlanabilir. Bunun için diğer dizilerde olduğu gibi elemanların
      * başlangıç değerleri küme parantezleri içinde yazılır. Her eleman
      * için kurucu fonksiyon, gönderilecek değerlerle birlikte çağrılır. */
-    Araba arabalar[3] = {Araba("Ford", 0), Araba("Toyota", 10), Araba("Fiat", 20)};
+    Araba arabalar[3] = {
+        Araba("Ford", 0),
+        Araba("Toyota", 10),
+        Araba("Fiat", 20)
+    };
 
     for (int i = 0; i < 3; i++)
     {
