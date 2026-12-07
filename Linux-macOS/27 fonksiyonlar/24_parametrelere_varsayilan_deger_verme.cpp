@@ -17,8 +17,8 @@ void cizgiCiz(int uzunluk = 10, char karakter = '-')
 int main(int argc, char** argv)
 {
     cizgiCiz();       // ---------- (uzunluk 10, karakter '-')
-    cizgiCiz(5);      // -----      (karakter '-')
-    cizgiCiz(5, '*'); // *****
+    cizgiCiz(5);      // -----      (uzunluk 5,  karakter '-')
+    cizgiCiz(5, '*'); // *****      (uzunluk 5,  karakter '*')
 
     return 0;
 }

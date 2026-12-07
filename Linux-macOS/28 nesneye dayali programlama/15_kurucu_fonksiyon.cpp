@@ -23,18 +23,12 @@ public:
 
     void hizlan()
     {
-        if (hiz <= 230)
-        {
-            hiz += 10;
-        }
+        if (hiz <= 230) hiz += 10;
     }
 
     void yavasla()
     {
-        if (hiz >= 10)
-        {
-            hiz -= 10;
-        }
+        if (hiz >= 10) hiz -= 10;
     }
 
     void hiziGoster()

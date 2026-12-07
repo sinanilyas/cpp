@@ -32,11 +32,15 @@ public:
 
 int main(int argc, char** argv)
 {
-    IslemGecmisi gecmis;
+    {
+        IslemGecmisi gecmis;
 
-    gecmis.yaz("Program başlatıldı.");
-    gecmis.yaz("Hesaplama yapıldı.");
-    gecmis.yaz("Program kapatıldı.");
+        gecmis.yaz("Program başlatıldı.");
+        gecmis.yaz("Hesaplama yapıldı.");
+        gecmis.yaz("Program kapatıldı.");
+    }
+
+    // Nesne hafızadan silindi ve dosya kapatıldı.
 
     cout << "İşlemler islem_gecmisi.txt dosyasına yazıldı." << endl;
 
