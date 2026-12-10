@@ -28,20 +28,26 @@ int main(int argc, char** argv)
     cout << ogrenci1.ad << ": " << ogrenci1.okul << endl;
     cout << ogrenci2.ad << ": " << ogrenci2.okul << endl;
 
+    /* Ali: Sakarya Üniversitesi
+     * Zeynep: Sakarya Üniversitesi */
+
     // okul üyesi ortak olduğu için bir nesneden değiştirilince hepsinde değişir.
     ogrenci1.okul = "Kocaeli Üniversitesi";
 
+    cout << ogrenci1.ad << ": " << ogrenci1.okul << endl;
     cout << ogrenci2.ad << ": " << ogrenci2.okul << endl;
 
-    // static üyeye nesne olmadan, sınıfın adı ve :: operatörü ile de erişilebilir.
-    cout << Ogrenci::okul << endl;
+    /* Ali: Kocaeli Üniversitesi
+     * Zeynep: Kocaeli Üniversitesi */
 
-    /* Ekran çıktısı:
-     * Ali: Sakarya Üniversitesi
-     * Zeynep: Sakarya Üniversitesi
-     * Zeynep: Kocaeli Üniversitesi
-     * Kocaeli Üniversitesi
-     */
+    // static üyeye nesne olmadan, sınıfın adı ve :: operatörü ile de erişilebilir.
+    Ogrenci::okul = "Boğaziçi Üniversitesi";
+
+    cout << ogrenci1.ad << ": " << ogrenci1.okul << endl;
+    cout << ogrenci2.ad << ": " << ogrenci2.okul << endl;
+
+    /* Ali: Boğaziçi Üniversitesi
+     * Zeynep: Boğaziçi Üniversitesi */
 
     return 0;
 }

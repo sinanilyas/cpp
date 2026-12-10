@@ -16,7 +16,7 @@ public:
     {
     }
 
-    Araba(string markaAdi, int baslangicHizi) : marka(markaAdi), hiz(baslangicHizi)
+    Araba(string m, int h) : marka(m), hiz(h)
     {
     }
 

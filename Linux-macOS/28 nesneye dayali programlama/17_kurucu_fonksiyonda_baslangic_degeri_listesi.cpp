@@ -30,9 +30,9 @@ public:
 
 int main(int argc, char** argv)
 {
-    Araba ford;
+    Araba araba;
 
-    ford.hiziGoster();
+    araba.hiziGoster();
 
     /* Ekran çıktısı:
      * Ford için başlangıç değerleri atandı.

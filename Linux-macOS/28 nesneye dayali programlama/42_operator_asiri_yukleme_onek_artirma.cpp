@@ -7,7 +7,7 @@ private:
     int sayi;
 
 public:
-    Sayac(int baslangicDegeri) : sayi(baslangicDegeri)
+    Sayac(int n) : sayi(n)
     {
     }
 

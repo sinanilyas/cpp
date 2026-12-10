@@ -10,10 +10,10 @@ private:
 
 public:
     // Kurucu fonksiyon da diğer fonksiyonlar gibi parametre alabilir.
-    Araba(string markaAdi, int baslangicHizi)
+    Araba(string m, int h)
     {
-        marka = markaAdi;
-        hiz = baslangicHizi;
+        marka = m;
+        hiz = h;
     }
 
     void hiziGoster()
