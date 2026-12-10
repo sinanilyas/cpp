@@ -12,7 +12,7 @@ private:
 public:
     /* Parametreler başlangıç değeri listesinde de kullanılabilir.
      * Gövdede yapılacak başka bir iş yoksa gövde boş bırakılır. */
-    Araba(string markaAdi, int baslangicHizi) : marka(markaAdi), hiz(baslangicHizi)
+    Araba(string m, int h) : marka(m), hiz(h)
     {
     }
 

@@ -34,9 +34,9 @@ int main(int argc, char** argv)
     SetConsoleCP(CP_UTF8);
     SetConsoleOutputCP(CP_UTF8);
 
-    Araba ford;
+    Araba araba;
 
-    ford.hiziGoster();
+    araba.hiziGoster();
 
     /* Ekran çıktısı:
      * Ford için başlangıç değerleri atandı.
