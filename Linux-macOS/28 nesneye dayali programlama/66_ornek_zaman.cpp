@@ -23,6 +23,22 @@ private:
         dakika = dakika % 60;
     }
 
+    /* Süreyi bir saniye azaltır. duzelt fonksiyonu negatif değerleri
+     * düzeltemediği için azaltma toplam saniye üzerinden yapılır.
+     * Süre negatif olamayacağı için 00:00:00 azaltılmaz. */
+    void birSaniyeAzalt()
+    {
+        int yeniSure = toplamSaniye() - 1;
+
+        if (yeniSure >= 0)
+        {
+            saat = 0;
+            dakika = 0;
+            saniye = yeniSure;
+            duzelt();
+        }
+    }
+
 public:
     /* Varsayılan parametre değerleri sayesinde nesne Zaman(), Zaman(1, 30)
      * ya da Zaman(0, 0, 90) gibi farklı sayıda değerle oluşturulabilir. */
@@ -48,10 +64,11 @@ public:
     // Süreyi iki basamaklı sayılarla yazdırır: 00:16:01
     void yazdir()
     {
-        // setfill kalıcıdır. setw yalnızca kendisinden sonraki değeri etkiler.
         // İki haneden kısa olan süreleri 0 ile iki haneye tamamla
+        // setfill kalıcıdır, o yüzden en başta bir kez yazılır
         cout << setfill('0');
 
+		// setw kalıcı değildir, yalnızca kendisinden sonraki değeri etkiler
         cout << setw(2) << saat << ":"
              << setw(2) << dakika << ":"
              << setw(2) << saniye << endl;
@@ -125,6 +142,24 @@ public:
 
         return eskiDeger;
     }
+
+    // Önek (--sure): Önce nesne azaltılır, sonra yeni değeri döndürülür.
+    Zaman operator--()
+    {
+        birSaniyeAzalt();
+
+        return Zaman(saat, dakika, saniye);
+    }
+
+    // Sonek (sure--): Önce eski değer saklanır, sonra nesne azaltılır.
+    Zaman operator--(int)
+    {
+        Zaman eskiDeger(saat, dakika, saniye);
+
+        birSaniyeAzalt();
+
+        return eskiDeger;
+    }
 };
 
 int main(int argc, char** argv)
@@ -146,6 +181,15 @@ int main(int argc, char** argv)
     (++sure).yazdir(); // 00:16:00
     (sure++).yazdir(); // 00:16:00
     sure.yazdir();     // 00:16:01
+
+    // Önek ve sonek --
+    Zaman geriSayim(0, 16, 1);
+
+    (--geriSayim).yazdir(); // 00:16:00
+    (geriSayim--).yazdir(); // 00:16:00
+    geriSayim.yazdir();     // 00:15:59
+
+    (--sifir).yazdir(); // 00:00:00 (Süre negatif olamayacağı için azaltılmaz.)
 
     // 00:15:61 düzeltilince 00:16:01 olur.
     Zaman ayniSure(0, 15, 61);
