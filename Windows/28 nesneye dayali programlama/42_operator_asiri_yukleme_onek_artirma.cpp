@@ -35,5 +35,8 @@ int main(int argc, char** argv)
     (++sayac).yazdir(); // 11 (Döndürülen nesne)
     sayac.yazdir();     // 11 (sayac nesnesi de artırıldı)
 
+    ++sayac;
+    sayac.yazdir();     // 12
+
     return 0;
 }
