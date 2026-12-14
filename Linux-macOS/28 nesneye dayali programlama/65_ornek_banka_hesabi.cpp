@@ -12,13 +12,13 @@ private:
     double bakiye;
 
 public:
-    BankaHesabi(string hesapSahibi) : sahip(hesapSahibi), bakiye(0)
+    BankaHesabi(string hesapSahibi) : sahip(hesapSahibi), bakiye(.0)
     {
     }
 
     void paraYatir(double miktar)
     {
-        if (miktar > 0)
+        if (miktar > .0)
         {
             bakiye += miktar;
         }
