@@ -34,7 +34,7 @@ int main(int argc, char** argv)
     cout << sizeof(notlar) << endl; // Genellikle 20
 
     // Dizinin adı, yani ilk elemanın adresi gönderilir.
-    yazdir(notlar, 5); // 10 20 30 40 50
+    yazdir(notlar, sizeof(notlar) / sizeof(notlar[0])); // 10 20 30 40 50
 
     return 0;
 }
